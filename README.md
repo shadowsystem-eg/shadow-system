@@ -3,11 +3,13 @@
 > [!CAUTION]
 > Shadow System is my own work. Cracking, hacking, modifying or re-uploading it without my permission will have serious consequences. If you want to do anything with it, ask me first.
 
+The binaries are sealed and check themselves at start-up; a modified copy refuses to run.
+
 ## Download v0.1
 
-- **[xenon.elf](https://github.com/shadowsystem-eg/shadow-system/releases/download/v0.1/xenon.elf)** - 1,498,220 bytes (1.43 MB) - the system itself
-- **[xenon-720p.elf](https://github.com/shadowsystem-eg/shadow-system/releases/download/v0.1/xenon-720p.elf)** - 1,498,220 bytes (1.43 MB) - the same build, forced to 720p
-- **[shadow-tilebench.elf](https://github.com/shadowsystem-eg/shadow-system/releases/download/v0.1/shadow-tilebench.elf)** - 618,216 bytes (604 KB) - the measurement program, not the system
+- **[xenon.elf](https://github.com/shadowsystem-eg/shadow-system/releases/download/v0.1/xenon.elf)** 1,499,716 bytes (1.43 MB) - the system itself
+- **[xenon-720p.elf](https://github.com/shadowsystem-eg/shadow-system/releases/download/v0.1/xenon-720p.elf)** - 1,499,716 bytes (1.43 MB) - the same build, forced to 720p
+- **[shadow-tilebench.elf](https://github.com/shadowsystem-eg/shadow-system/releases/download/v0.1/shadow-tilebench.elf)** - 618,848 bytes (604 KB) - the measurement program, not the system
 
 Built by one 20-year-old, on his own.
 
@@ -156,7 +158,7 @@ Free to use. Not free to re-upload, modify and republish: ask first.
 ## Checksums (sha256)
 
 ```
-10a048712c2839404219dccfa05fb32bce80e1ed52c9fc710c365a8c74d723ab  xenon.elf
-f50cccb22189668250fbe91509ef0177b10c1a328d43e451306c5865011b8218  xenon-720p.elf
-859e1fcbef4f5ae12bdb1925c71e59a2e7a0437e7ce5cf0aa9a2d3c2e8d59c6e  shadow-tilebench.elf
+1017c9ee9140f9e5f0d1576f002d737db2ed2879e3c24c650f12bd6dc3656c27  xenon.elf
+1b4999cf1c6e58fd696a61c18a9416d62f503ce5e1cbb9ed5fd6cb485e03383c  xenon-720p.elf
+8543ecf90f446cea497631aaba56a3b3908e43d0b504be2d9cf7214e05fbb09d  shadow-tilebench.elf
 ```
