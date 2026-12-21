@@ -9,6 +9,8 @@
 - **[xenon-720p.elf](https://github.com/shadowsystem-eg/shadow-system/releases/download/v0.1/xenon-720p.elf)** - 1,497,724 bytes (1.43 MB) - the same build, forced to 720p
 - **[shadow-tilebench.elf](https://github.com/shadowsystem-eg/shadow-system/releases/download/v0.1/shadow-tilebench.elf)** - 617,976 bytes (604 KB) - the measurement program, not the system
 
+Built by one 20-year-old, on his own.
+
 Everything is on the [v0.1 release page](https://github.com/shadowsystem-eg/shadow-system/releases/tag/v0.1).
 
 ## What Shadow System is
