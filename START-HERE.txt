@@ -1,97 +1,49 @@
 SHADOW SYSTEM
 
-Three files and this note. Nothing else. Copy them to the main folder of the
-flash drive you already use, the one your console loads from. Nothing is
-deleted, and no other file is touched.
+One file and this note. Nothing else. Copy the file to the USB stick your
+console already loads from, or to a folder on the console's own drive.
+Nothing is deleted, and no other file is touched.
 
-One caution, because two of the names are common ones: if your stick already
-holds a xenon.elf and it is not one of mine, keep a copy of it somewhere
-before you copy these in. Copying replaces a file with the same name, and that
-is the only way anything of yours could be lost.
+One caution: if that place already holds a Shadow.xex and it is not this one,
+keep a copy of it somewhere before you copy this one in. Copying replaces a
+file with the same name, and that is the only way anything of yours could be
+lost.
 
+THE FILE
 
-THE THREE FILES
+Shadow.xex
+ The system itself, the whole thing: the dashboard with APPS, GAMES and
+ WALLS, the settings, the screens that need a server, and the on-screen
+ keyboard. Start this one to see the system.
 
-xenon.elf
-  The system itself, the whole thing: the code for the phone app, the
-  character, the controller, then the main screen with its startup sound.
-  Start this one to see the system.
+WHERE IT GOES
 
-xenon-720p.elf
-  The same system, forced to 720p. Use it if the picture from xenon.elf is
-  cut at the edges or looks wrong on your screen. Otherwise ignore it.
+On the stick the console already reads, or in a folder on the console's own
+drive. The main folder of the stick is one less step.
 
-shadow-tilebench.elf
-  Not the system. A measurement program that reports how fast one part of a
-  future version would run on your console. It shows numbers and nothing
-  else. Run it once and tell me the numbers.
+HOW TO START IT
 
+Put the file where your console finds its files, plug the stick in, and start
+it the way you normally start a program on that console. If your console goes
+straight into a dashboard instead, the loader is behind whatever you normally
+do to reach it. Tell me what you see at start-up and I will tell you where to
+put the file.
 
-WHERE THEY GO
+WHAT IT DOES NOT DO
 
-The main folder of the stick, the same place your console finds its files
-today. A folder inside it also works, but the main folder is one less step.
+It installs nothing, changes no config, and writes only inside its own folder:
+a shadow-shots folder beside the program, where X puts a screenshot.
 
+There is no network at all, so every screen that would need a server says so
+on screen instead of pretending to work. There is no physical keyboard; text
+is typed on its own on-screen keyboard. The sound has never been heard on real
+hardware.
 
-HOW TO START ONE
+IT HAS NOT BEEN RUN ON A REAL CONSOLE YET
 
-Put the file in the main folder of the stick, plug the stick in, and switch
-the console on. The loader finds it and starts it by itself. There is nothing
-to press.
+If it fails, that is on us and not on your setup.
 
-If your console goes straight into a dashboard instead, the loader is behind
-whatever you normally do to reach it. Tell me what you see at start-up and I
-will tell you the exact move.
+IF SOMETHING GOES WRONG
 
-
-WHAT XENON.ELF SHOWS
-
-If the system has never run on this stick, it asks three things in this order:
-
-  1. a code to scan with your phone camera, for the phone app. This step has
-     no skip: it goes on when the phone app answers on the same network. If
-     the phone app is not there yet, the screen says "Phone app not found on
-     this network." and stays on it. That is what it is built to do.
-  2. the character that stands in the corner: left and right to choose, then
-     Enter or A
-  3. which device you are using: press a button on the controller, or any key
-     on the keyboard
-
-It starts in English. The language is changed in Settings, where the
-Community row also carries the two codes for the server and the project page.
-
-Then the main screen opens with a short sound.
-
-If it has run before on this stick, it goes straight to the main screen.
-
-A keyboard works for all of it: the arrow keys move, Enter is A, Backspace or
-Escape is B, and the digits 8, 2, 4 and 6 move the pointer with 5 to click.
-
-
-WHAT SHADOW-TILEBENCH.ELF SHOWS
-
-A dark screen, the word TILEBENCH, and two blocks of numbers: a time in
-milliseconds per frame and a frames-per-second figure for each. Orange is the
-one I need, green is there for comparison. Under them, how many frames were
-measured, and at the bottom: reset the console to leave.
-
-It takes about two seconds to fill in, because it measures first and shows
-after. A photograph of the screen is enough.
-
-
-GETTING OUT
-
-Both programs stay on screen until you leave them. Switch the console off
-with its power button and on again. Nothing is written to the stick by the
-benchmark, and nothing is changed by the system beyond the settings file it
-keeps, so there is nothing to undo.
-
-
-TWO THINGS TO KNOW
-
-FreeStyle Dash cannot start these files. It can start .xex programs; these are
-not that kind. They are started by the loader at power-on.
-
-The system is not connected to anything yet unless the phone app is on the
-network. The chat screen will say so in plain words, and it will not pretend
-to have sent anything.
+Say what you saw on screen and which file you started. Keep the file you
+replaced, if there was one, so you can put it back.
