@@ -5,12 +5,12 @@
 
 ## Download
 
-- **[Shadow.xex](https://github.com/shadowsystem-eg/shadow-system/releases/download/v0.3/Shadow.xex)** - 2,465,792 bytes (2.35 MB) - the system, as one Xbox 360 title
-- SHA-256: `6f6fe8bf93dcc2d60b1e75ca2e8313363b6c42b9bc04e799fb0609a6a1e5e100`
+- **[Shadow-v15.xex](https://github.com/shadowsystem-eg/shadow-system/releases/download/v0.15/Shadow-v15.xex)** - 2,523,136 bytes (2.41 MB) - the system, as one Xbox 360 title
+- SHA-256: `ad036fbc86dabc17dfda3b2a2f2396a10b4c2495a80c7ac18d8ea3d0544a6c49`
 
 Built by one 20-year-old, on his own.
 
-Everything is on the [v0.3 release page](https://github.com/shadowsystem-eg/shadow-system/releases/tag/v0.3).
+Everything is on the [build 15 release page](https://github.com/shadowsystem-eg/shadow-system/releases/tag/v0.15). The older builds are on the [releases page](https://github.com/shadowsystem-eg/shadow-system/releases).
 
 ## What Shadow System is
 
@@ -26,6 +26,9 @@ It is free to use.
 - **Dashboard.** The main screen, with the time and settings around it.
 - **APPS, GAMES and WALLS.** The dashboard's three sections. APPS holds the
  programs, GAMES holds the games, WALLS holds the wallpapers.
+- **Profiles.** Each person on the console keeps their own name and picture,
+ stored on the stick. There is no account, no password, and nothing is sent
+ anywhere.
 - **Store.** A store screen for browsing and installing content from the
  Shadow System server. Without the server it says so on screen.
 - **Music player.** Plays audio from the stick while the dashboard stays
@@ -33,7 +36,7 @@ It is free to use.
 - **Chat.** A chat screen for talking to the server. Without the server it says
  so in plain words instead of pretending to have sent anything.
 - **Update check.** Asks the server whether a newer build exists; without the
- server it says so on screen.
+ server it says so on screen. Do not use it in this build yet.
 - **Community page.** Two QR codes: one for the Discord server, one for the
  Facebook page. Both are also readable from Settings.
 - **Settings.** The language and the other options, including the Community
@@ -47,51 +50,67 @@ Settings.
 
 - A modified Xbox 360 that can run homebrew - a JTAG, RGH or similar console.
 - A USB stick the console already reads, formatted the way it already is.
-- The system file, `Shadow.xex`, on the stick or on the console's own drive.
+- The system file, `Shadow-v15.xex`, on the stick or on the console's own drive.
 
 Nothing else. No disc, no network, no computer attached.
 
 ## How to install it
 
-1. Download `Shadow.xex`.
+1. Download `Shadow-v15.xex`.
 2. Put it on the USB stick the console loads from, or in a folder on the
  console's own drive.
-3. If that place already holds a `Shadow.xex` that is not this one, keep a copy
- of it somewhere first. Copying replaces a file with the same name, and that
- is the only way anything of yours could be lost.
+3. If that place already holds a `Shadow.xex` or `Shadow-v15.xex` that is not
+ this one, keep a copy of it somewhere first. Copying replaces a file with the
+ same name, and that is the only way anything of yours could be lost.
 4. Start it from the loader or dashboard you normally use.
 
-It installs nothing, changes no config, and writes only inside its own folder:
-a `shadow-shots` folder beside the program for screenshots.
+It installs nothing, changes no config, and writes only its own files: a
+`shadow-shots` folder beside the program for screenshots, and the settings and
+profile files it keeps.
 
 ## Build
 
+- Build number: 15
+- Built: 24 December 2026, 15:19 UTC
 - Source: this repository
 - Toolchain: xsdk
-- Target: `Shadow.xex`, one Xbox 360 title
+- Target: `Shadow-v15.xex`, one Xbox 360 title
 
-## What changed in this version
+## What changed in this build
 
-The dashboard is now an Xbox 360 title:
+Since the first title build (v0.3):
 
-- One file, `Shadow.xex`, which runs from a USB stick or the console's own
- drive.
-- It boots and draws, and the pad drives it.
-- GAMES scans for games and lists them with the covers already sitting next to
- them; A hands the console to the chosen game.
-- X writes a screenshot into a `shadow-shots` folder beside the program.
-- No network at all: every screen that would need a server says so on screen.
-- No physical keyboard: text is typed on its own on-screen keyboard.
+- **Profiles.** A picker at start-up when more than one person is on the
+ console, a profile editor with a name, a picture and an optional pass, a chip
+ on the home screen, and Settings > Account opening the roster. Each profile is
+ a file on the stick.
+- **See-through panels.** Settings, Music and Store draw their panels as a dark
+ wash with a soft edge instead of a solid card, so the background picture shows
+ through on every screen.
+- **The canvas is the screen.** The title now draws 1280x720 instead of a
+ quarter-size picture in the top-left corner.
+- **The frame path.** The frame is tiled into the front buffer by the SDK's own
+ uploader, and its range is invalidated before the swap.
+- **Build 13** fixed a freeze when leaving the title back to the dashboard: the
+ title never closed the display before handing the console back, and left a
+ registration in place that the SDK freezes on when the next title starts.
+- **Build 12** fixed a freeze where the title drew one frame and never
+ presented another, made the on-screen keyboard fully clickable, made the music
+ player play, made the home cards start the game instead of restarting the
+ console, and fixed two colour bugs.
 
 ## Known limitations
 
-- **It has not been run on a real console yet.** If it fails, that is on us and
- not on your setup.
+- **It has not been run on a real console by us.** Every screen in this build
+ has only been rendered on a PC, from the same drawing code the title compiles.
+- The banding some people saw on earlier builds is not proven fixed. The frame
+ path is rewritten the way the SDK says it should be, but only a console can
+ say whether the bars are gone.
+- Do not use the update screen in this build yet.
 - There is no network at all. Every screen that would need a server says so on
  screen.
 - There is no physical keyboard; text is typed on its own on-screen keyboard.
-- The sound has never been heard on real hardware.
-- It installs nothing, changes no config, and writes only inside its own folder.
+- It installs nothing, changes no config, and writes only its own files.
 
 ## FAQ
 
@@ -105,10 +124,10 @@ No. It is one file on the stick. Nothing is installed, nothing is overwritten,
 and taking the file off the stick puts everything back as it was.
 
 **Which file do I put on the stick?**
-`Shadow.xex`. It is the only file in the release.
+`Shadow-v15.xex`. It is the only file in the release.
 
 **Is it finished?**
-It runs, it draws, and the screens are all there. It is version 0.3 and it has
+It runs, it draws, and the screens are all there. It is build 15, and it has
 not been tested on real hardware yet.
 
 **Can I share it?**
