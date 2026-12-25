@@ -101,16 +101,24 @@ Since the first title build (v0.3):
 
 ## Known limitations
 
-- **It has not been run on a real console by us.** Every screen in this build
- has only been rendered on a PC, from the same drawing code the title compiles.
-- The banding some people saw on earlier builds is not proven fixed. The frame
- path is rewritten the way the SDK says it should be, but only a console can
- say whether the bars are gone.
-- Do not use the update screen in this build yet.
-- There is no network at all. Every screen that would need a server says so on
- screen.
-- There is no physical keyboard; text is typed on its own on-screen keyboard.
-- It installs nothing, changes no config, and writes only its own files.
+- **Nothing here has been run on a real Xbox 360 by me.** Every screen is rendered from the same drawing code the console build compiles, and the files are built for the console, but the hardware runs are done by volunteers and I say what they reported rather than what I hope.
+- It does not start games. Use FreeStyle Dash or Aurora for that.
+- The `xenon.elf` build does not start a browser, a Linux install or `.xex` programs.
+- The `xenon.elf` build's chat, store and update check need the phone app on the same network. On their own they say they are not connected.
+- The first run of `xenon.elf` asks for the phone-app code and has no skip: it goes on when the phone app answers.
+
+## The `.xex` build and its chat
+
+`Shadow.xex` is a separate build. It runs from Aurora, FreeStyle Dash or directly, and it does not need the phone app.
+
+- It reaches the Shadow System server itself, over HTTPS, from the console. No phone, no PC, no relay in the path.
+- An account can be created on the console, and signed in to, with a handle and a password. The field labelled Username is the handle.
+- It lists your conversations, opens one, sends a message, and shows a message arriving while the conversation is open.
+- It needs two files in the same folder: `Shadow.xex` and `cacert.pem`. Without `cacert.pem` it cannot check a certificate and the chat says so in those words.
+- It needs a USB keyboard to type a handle, a password or a message. There is no on-screen keyboard in this build.
+- It writes `shadow.log` beside itself: every request, the answer, and the error in the server's own words.
+- It does not play video, show a picture sent in a chat, or record or play voice notes. None of that is in it yet.
+- It has not been run on a console yet either. What is proven is that the requests it builds are the ones the server documents: the same code, built for a PC, sent them to the live server and the server answered in its own words.
 
 ## FAQ
 
