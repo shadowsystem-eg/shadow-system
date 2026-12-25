@@ -8,6 +8,10 @@
 - **[Shadow-v15.xex](https://github.com/shadowsystem-eg/shadow-system/releases/download/v0.15/Shadow-v15.xex)** - 2,523,136 bytes (2.41 MB) - the system, as one Xbox 360 title
 - SHA-256: `ad036fbc86dabc17dfda3b2a2f2396a10b4c2495a80c7ac18d8ea3d0544a6c49`
 
+One more file is needed for the chat: `cacert.pem`, which has to sit in the
+same folder as the program. It is not in the download above yet; the section
+"The `.xex` build and its chat" says what it is for.
+
 Built by one 20-year-old, on his own.
 
 Everything is on the [build 15 release page](https://github.com/shadowsystem-eg/shadow-system/releases/tag/v0.15). The older builds are on the [releases page](https://github.com/shadowsystem-eg/shadow-system/releases).
@@ -26,9 +30,10 @@ It is free to use.
 - **Dashboard.** The main screen, with the time and settings around it.
 - **APPS, GAMES and WALLS.** The dashboard's three sections. APPS holds the
  programs, GAMES holds the games, WALLS holds the wallpapers.
-- **Profiles.** Each person on the console keeps their own name and picture,
- stored on the stick. There is no account, no password, and nothing is sent
- anywhere.
+- **Profiles.** In the `Shadow-v15.xex` build each person on the console keeps
+ their own profile: a name, a picture and an optional local pass, stored on
+ the stick. Nothing about a profile is sent anywhere. The `xenon.elf` build
+ has no profiles; its first run asks for a character and a device instead.
 - **Store.** A store screen for browsing and installing content from the
  Shadow System server. Without the server it says so on screen.
 - **Music player.** Plays audio from the stick while the dashboard stays
@@ -52,7 +57,9 @@ Settings.
 - A USB stick the console already reads, formatted the way it already is.
 - The system file, `Shadow-v15.xex`, on the stick or on the console's own drive.
 
-Nothing else. No disc, no network, no computer attached.
+Nothing else is needed to start it: no disc, no network, no computer attached.
+The chat is the one exception - it needs a network and the second file,
+`cacert.pem`, described below.
 
 ## How to install it
 
@@ -109,12 +116,12 @@ Since the first title build (v0.3):
 
 ## The `.xex` build and its chat
 
-`Shadow.xex` is a separate build. It runs from Aurora, FreeStyle Dash or directly, and it does not need the phone app.
+`Shadow-v15.xex` is a separate build. It runs from Aurora, FreeStyle Dash or directly, and it does not need the phone app.
 
 - It reaches the Shadow System server itself, over HTTPS, from the console. No phone, no PC, no relay in the path.
 - An account can be created on the console, and signed in to, with a handle and a password. The field labelled Username is the handle.
 - It lists your conversations, opens one, sends a message, and shows a message arriving while the conversation is open.
-- It needs two files in the same folder: `Shadow.xex` and `cacert.pem`. Without `cacert.pem` it cannot check a certificate and the chat says so in those words.
+- It needs two files in the same folder: `Shadow-v15.xex` and `cacert.pem`. Without `cacert.pem` it cannot check a certificate and the chat says so in those words.
 - It needs a USB keyboard to type a handle, a password or a message. There is no on-screen keyboard in this build.
 - It writes `shadow.log` beside itself: every request, the answer, and the error in the server's own words.
 - It does not play video, show a picture sent in a chat, or record or play voice notes. None of that is in it yet.
