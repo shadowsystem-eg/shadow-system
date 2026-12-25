@@ -3,6 +3,21 @@
 > [!CAUTION]
 > Shadow System is my own work. Cracking, hacking, modifying or re-uploading it without my permission will have serious consequences. If you want to do anything with it, ask me first.
 
+## Screenshots
+
+![Home screen](docs/screenshots/01-home.png)
+
+![Music player](docs/screenshots/03-music.png)
+
+![Settings](docs/screenshots/04-settings.png)
+
+## What works in this build
+
+- The home screen, the games shelf, music, apps, the browser, settings and wallpapers all work.
+- The chat and the store are screens in the build, but they need a server, and no server ships with it yet.
+- Anything that persists - settings, profiles, music, wallpapers, the store list - needs a USB drive attached. Without one it runs and forgets everything when it exits.
+- Starting a game from the shelf has never been run on a console.
+
 ## Download
 
 - **[Shadow-v15.xex](https://github.com/shadowsystem-eg/shadow-system/releases/download/v0.15/Shadow-v15.xex)** - 2,523,136 bytes (2.41 MB) - the system, as one Xbox 360 title
